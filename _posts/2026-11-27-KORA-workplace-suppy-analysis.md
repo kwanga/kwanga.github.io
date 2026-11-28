@@ -4,20 +4,18 @@ title: "Kora 2025: Tracing a Nearly 3x Jump in Order Value to 18 Contract Accoun
 date: 2026-11-27
 github_repo_url: "https://github.com"
 slides:
-  - "assets/images/retail-slide1.png"
-  - "assets/images/retail-slide2.png"
-  - "assets/images/retail-slide3.png"
-  - "assets/images/retail-slide4.png"
-  - "assets/images/retail-slide5.png"
-  - "assets/images/retail-slide6.png"
-  - "assets/images/retail-slide7.png"
-  - "assets/images/retail-slide8.png"
-  - "assets/images/retail-slide9.png"
-  - "assets/images/retail-slide10.png"
-  - "assets/images/retail-slide11.png"
-  - "assets/images/retail-slide12.png"
-  - "assets/images/retail-slide13.png"
-  - "assets/images/retail-slide14.png"
+  - "assets/images/kora p1.png"
+  - "assets/images/kora p2.png"
+  - "assets/images/kora p3.png"
+  - "assets/images/kora p4.png"
+  - "assets/images/kora p5.png"
+  - "assets/images/kora p6.png"
+  - "assets/images/kora p7.png"
+  - "assets/images/kora p8.png"
+  - "assets/images/kora p9.png"
+  - "assets/images/kora p10.png"
+  - "assets/images/kora p11.png"
+  - "assets/images/kora p12.png"
 ---
 Monthly order value nearly tripled from May and 18 accounts out of 1,085 explain it.
 
