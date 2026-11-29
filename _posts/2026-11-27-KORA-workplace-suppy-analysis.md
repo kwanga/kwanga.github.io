@@ -2,7 +2,7 @@
 layout: project-slides
 title: "Kora 2025: Tracing a Nearly 3x Jump in Order Value to 18 Contract Accounts"
 date: 2026-11-27
-github_repo_url: "https://github.com"
+github_repo_url: "https://github.com/kwanga/Kora-Workplace-Supply"
 slides:
   - "assets/images/kora p1.png"
   - "assets/images/kora p2.png"

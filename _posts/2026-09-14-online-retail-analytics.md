@@ -2,7 +2,7 @@
 layout: project-slides
 title: "Uncovering an 84% Revenue Concentration Risk Through Customer Segmentation"
 date: 2026-09-14
-github_repo_url: "https://github.com"
+github_repo_url: "https://github.com/kwanga/uk-gift-shop-Retail-analysis.git"
 slides:
   - "assets/images/retail-slide1.png"
   - "assets/images/retail-slide2.png"
